@@ -20,3 +20,8 @@ user creation using ansible
         state: present
         create_home: true
 ```
+Create a password
+
+```
+passwd bitroidapps
+```
